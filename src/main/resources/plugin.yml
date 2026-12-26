@@ -1,0 +1,18 @@
+name: BookSlots
+version: 1.2
+main: sk.bookslots.BookSlots
+api-version: '1.21'
+commands:
+  kniha:
+    description: Da ti kuzelnu knizku
+    usage: /kniha <strength|regen|super|ultra> [hrac]
+    permission: bookslots.give
+  knihy:
+    description: Otvori menu s knizkovymi slotmi
+    usage: /knihy
+    permission: bookslots.use
+permissions:
+  bookslots.give:
+    default: op
+  bookslots.use:
+    default: true
